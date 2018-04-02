@@ -881,7 +881,6 @@ Methods
 | `Task` | CancelAllOrders(`CancelAllOrdersParameter` parameter) |  | 
 | `Task` | CancelChildOrder(`CancelChildOrderParameter` parameter) |  | 
 | `Task` | CancelParentOrder(`CancelParentOrderParameter` parameter) |  | 
-| `Task<T>` | Get(`String` path, `Dictionary<String, Object>` query = null) |  | 
 | `Task<CryptoCurrencyAddress[]>` | GetAddresses() |  | 
 | `Task<Balance[]>` | GetBalance() |  | 
 | `Task<BankAccount[]>` | GetBankAccounts() |  | 
@@ -901,10 +900,6 @@ Methods
 | `Task<TradingCommission>` | GetTradingCommission(`String` productCode) |  | 
 | `Task<Withdrawal>` | GetWithdrawal(`String` messageId) |  | 
 | `Task<Withdrawal[]>` | GetWithdrawals(`Nullable<Int32>` count = null, `Nullable<Int32>` before = null, `Nullable<Int32>` after = null) |  | 
-| `Task<T>` | Post(`String` path, `Object` body) |  | 
-| `Task<T>` | Post(`String` path, `Dictionary<String, Object>` query, `Object` body) |  | 
-| `Task` | Post(`String` path, `Object` body) |  | 
-| `Task` | Post(`String` path, `Dictionary<String, Object>` query, `Object` body) |  | 
 | `Task<PostResult>` | SendChildOrder(`SendChildOrderParameter` parameter) |  | 
 | `Task<PostResult>` | SendCoin(`SendCoinParameter` parameter) |  | 
 | `Task<PostResult>` | SendParentOrder(`SendParentOrderParameter` parameter) |  | 
@@ -994,7 +989,6 @@ Static Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Task<T>` | Get(`String` path, `Dictionary<String, Object>` query = null) |  | 
 | `Task<Board>` | GetBoard(`String` productCode) |  | 
 | `Task<BoardState>` | GetBoardState(`String` productCode) |  | 
 | `Task<Chat[]>` | GetChat(`Nullable<DateTime>` fromDate = null) |  | 
